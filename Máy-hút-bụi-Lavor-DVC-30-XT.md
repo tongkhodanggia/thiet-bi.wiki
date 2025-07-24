@@ -54,13 +54,6 @@ Cùng kinh doanh 1 mặt hàng nhưng mỗi đơn vị phân phối sẽ niêm y
 Do đó bạn cần khảo giá kỹ trước khi chốt đơn, đảm bảo mua được hàng chuẩn với mức phí phải chăng nhất.
 
 
-Tổng kho Đặng Gia là địa chỉ uy tín chuyên cung cấp các thiết bị công nghiệp (máy chà sàn, tháp giải nhiệt, máy rửa xe, máy nén khí, máy hút bụi công nghiệp…), phụ trợ kỹ thuật trên toàn quốc. 
-
-Địa chỉ: 124 Trịnh Văn Bô, Phường Xuân Phương, Quận Nam Từ Liêm, TP Hà Nội
-Số điện thoại: 0983 113 582 - 0977 658 099
-
-[https://trungtammuasam.vn](https://trungtammuasam.vn)
-
 4. Khắc phục lỗi thường gặp ở Máy hút bụi công suất VIP Lavor DVC 30 XT
 Nhìn chung, Máy hút bụi công suất VIP Lavor DVC 30 XT có độ bền cao. Song, nếu không dùng đúng cách hoặc bảo trì định kỳ, máy có thể gặp một số trục trặc. Sau đây là một số lỗi phổ biến và cách khắc phục hiệu quả.
 Máy không hút hoặc yếu: Do ống hút bị cuốn tóc hoặc giấy, bụi lớn, thùng chứa đầy, motor quá nhiệt. Nên rút nguồn, kiểm tra ống hút, đầu hút, đổ bụi trong thùng chứa và vệ sinh bộ lọc. Nếu máy vẫn hút yếu, hãy tắt máy và chờ 10 - 15 phút rồi khởi động lại. 
@@ -68,3 +61,9 @@ Máy hút bụi không chạy: Do chưa cắm điện, ổ điện lỏng, hoặ
 Máy khét: Do hoạt động quá tải hoặc kẹt cánh quạt, bộ lọc quá bẩn. Trường hợp này cần tắt máy lập tức, kiểm tra và vệ sinh thùng chứa, túi lọc, đầu hút. Cho máy nghỉ ngơi ít nhất 30 phút rồi thử lại. Nếu vẫn có mùi khét, bạn cần mang đi bảo hành.
 Máy trào ngược: Do thùng chứa đầy, phao chống tràn đã kích hoạt hoặc có lỗi ở phao, hoặc người dùng chưa tháo túi lọc bụi khi chuyển sang chế độ hút nước. Bạn nên đổ nước trong thùng, vệ sinh phao, kiểm tra và loại bỏ tình trạng tắc đường ống, chú ý gỡ túi lọc bụi khi hút nước.
 
+Tổng kho Đặng Gia là địa chỉ uy tín chuyên cung cấp các thiết bị công nghiệp (máy chà sàn, tháp giải nhiệt, máy rửa xe, máy nén khí, máy hút bụi công nghiệp…), phụ trợ kỹ thuật trên toàn quốc. 
+
+Địa chỉ: 124 Trịnh Văn Bô, Phường Xuân Phương, Quận Nam Từ Liêm, TP Hà Nội
+Số điện thoại: 0983 113 582 - 0977 658 099
+
+[https://trungtammuasam.vn](https://trungtammuasam.vn)
