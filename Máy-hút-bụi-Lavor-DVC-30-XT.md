@@ -23,7 +23,7 @@ Khi vận hành, motor máy có thể giải phóng luồng gió có áp suất 
 
 Khi bạn áp đầu hút vào điểm cần vệ sinh, bụi bẩn sẽ không còn đường trú ẩn. Tất cả đều được thu gom, dẫn thẳng vào thùng chứa bên trên.
 
-Với lực hút ấn tượng, [máy hút bụi nhà xưởng](https://trungtammuasam.vn/may-hut-bui-cong-nghiep.html) không chỉ làm sạch bụi khô (thành phần dễ phân tách khỏi bề mặt bám dính) mà còn vệ sinh được cả bụi ướt (khó loại bỏ).
+Với lực hút ấn tượng, [máy hút bụi vệ sinh công nghiệp](https://trungtammuasam.vn/may-hut-bui-cong-nghiep.html) không chỉ làm sạch bụi khô (thành phần dễ phân tách khỏi bề mặt bám dính) mà còn vệ sinh được cả bụi ướt (khó loại bỏ).
 
 Đặc biệt, các thông số kỹ thuật máy được duy trì trước sau như một, không suy kiệt trong giai đoạn sau này.
 
